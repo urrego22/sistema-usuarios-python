@@ -1,0 +1,1 @@
+"""app - Paquete principal del Sistema de Gestión de Usuarios."""
