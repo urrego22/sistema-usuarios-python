@@ -124,7 +124,8 @@ from app.usuarios.gestor import registrar_usuario
 ### Uso del sistema
 ![Uso](capturas/captura_06_uso.png)
 
-
+### Repositorio en GitHub
+![GitHub](capturas/captura_07_github.png)
 
 ---
 
