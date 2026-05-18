@@ -131,7 +131,7 @@ from app.usuarios.gestor import registrar_usuario
 
 ## Video de reflexión
 
-🎥 [Ver video en YouTube](https://youtube.com/TU-ENLACE-AQUI)
+🎥 [Ver video en YouTube](https://youtu.be/pqI8KB0ZbEw)
 
 Temas cubiertos en el video:
 - Ventajas de modularizar el código
